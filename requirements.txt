@@ -1,0 +1,5 @@
+flask
+pygame
+requests
+pywin32
+psutil
